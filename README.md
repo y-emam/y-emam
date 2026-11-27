@@ -29,17 +29,15 @@
 
 ###
 
-<h3 align="left">👩‍💻  About Me</h3>
+<h3 align="left">👨‍💻 About Me</h3>
 
 ###
 
-- **Education:** Dedicated Computer Science and Artificial Intelligence student
-- **Passion:** Enthusiastic about Software Engineering and adept problem-solving skills
-- **Programming Languages:** Proficient in Python and JavaScript
-- **Project Enthusiast:** Thrives on hands-on projects, turning theoretical concepts into practical solutions
-- **Continuous Learning:** Actively stays informed about the latest advancements in Technology
-- **Proactive Mindset:** Approaches challenges with a proactive problem-solving mindset
-- **Collaboration:** Eager to contribute and collaborate, seeking opportunities for personal and professional growth
+- Software engineer based in Cairo, Egypt. B.Sc. in Computer Science (AI major), Cairo University, 2024.
+- I build backends and full-stack apps, mostly in **Python** and **JavaScript/TypeScript**, usually on **PostgreSQL**.
+- At IBM I built the AI travel assistant and its booking integrations for a tourism super app. At IgniteTech I built plugins, performance fixes and migrations for enterprise community platforms.
+- Lately working on Odoo modules, RAG search, and serverless pipelines on AWS.
+- Competitive programming in C++ (ECPC 2022).
 
 ###
 
